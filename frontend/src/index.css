@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-earth-50 text-earth-900 font-sans antialiased;
+    font-family: 'Outfit', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Custom premium styling classes */
+.timeline-dot {
+  @apply w-4 h-4 rounded-full border-2 border-white shadow-sm flex items-center justify-center;
+}
+
+.timeline-line {
+  @apply w-0.5 bg-earth-200 grow;
+}
